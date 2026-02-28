@@ -1,0 +1,2 @@
+# 326komutlardizisi
+komutlardizisi
